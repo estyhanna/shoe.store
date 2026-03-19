@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shoe Palace</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(to right,#f12711,#f5af19);
+margin:0;
+text-align:center;
+color:white;
+}
+
+nav{
+background:black;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+.sale{
+font-size:70px;
+margin-top:60px;
+font-weight:bold;
+}
+
+.subtitle{
+font-size:25px;
+margin-bottom:40px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+color:black;
+width:250px;
+padding:15px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.old{
+text-decoration:line-through;
+color:red;
+}
+
+.new{
+color:green;
+font-size:22px;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="running.html">Running</a>
+<a href="basketball.html">Basketball</a>
+<a href="football.html">Football</a>
+<a href="limited.html">Limited</a>
+<a href="contact.html">Contact</a>
+<a href="chart.html">Chart</a>
+</nav>
+
+<div class="sale">
+🔥 MEGA SHOE SALE 🔥
+</div>
+
+<div class="subtitle">
+Up to 50% OFF on the coolest sneakers!
+</div>
+
+<div class="container">
+
+<div class="card">
+<img src="cool3.jpg">
+<h3>Lightning Runner</h3>
+<p>Run faster than ever.</p>
+<p class="old">$120</p>
+<p class="new">$70</p>
+</div>
+
+<div class="card">
+<img src="cool.jpg">
+<h3>Street King</h3>
+<p>Comfort meets style.</p>
+<p class="old">$150</p>
+<p class="new">$90</p>
+</div>
+
+<div class="card">
+<img src="cool4.jpg">
+<h3>Air Motion</h3>
+<p>Feel like you're flying.</p>
+<p class="old">$180</p>
+<p class="new">$99</p>
+</div>
+
+</div>
+
+</body>
+</html>
